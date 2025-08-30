@@ -1,4 +1,3 @@
-import { SignedIn, SignedOut, SignInButton, UserButton } from '@clerk/clerk-react';
 
 
 
@@ -32,12 +31,7 @@ export const Header = () => {
         <p className=" text-white hover:text-[#9AE39E] cursor-pointer">Docs</p>{" "}
       </div>
       <div className="w-48 flex justify-between">
-          <SignedOut>
-        <SignInButton />
-      </SignedOut>
-      <SignedIn>
-        <UserButton />
-      </SignedIn>
+       
         <button className="p-4 pt-2 pb-2 border-[#9AE39E] border-2 border-solid cursor-pointer hover:bg-[#9AE39E] hover:text-black text-[#9AE39E]  ">Sign In</button>
         <button className="p-4 pt-2 pb-2 border-[#9AE39E] border-2 border-solid cursor-pointer hover:bg-white hover:text-[#9AE39E]  bg-[#9AE39E]">Sign Up</button>
       </div>
