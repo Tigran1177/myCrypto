@@ -1,0 +1,10 @@
+@import "tailwindcss";
+body{
+  display: flex;
+  justify-content: center;
+  background-color: black;
+}
+svg{
+  color: white;
+  display: inline;
+}
